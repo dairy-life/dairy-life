@@ -47,6 +47,10 @@ Email address: __ruiyang.dai@inria.fr__
 7.  R. Dai.
     [*On the Gram matrix of standard inner products of asymmetrically-weighted Hermite functions*](https://arxiv.org/abs/2609.01144).
     2026.
+8.  R. Dai.
+    [*On the convergence of Fourier/Hermite spectral methods with polynomial weights in velocity for the Vlasov-Poisson system*](https://arxiv.org/abs/2608.09827).
+    2026.
+
 
 # Public repositories
 
